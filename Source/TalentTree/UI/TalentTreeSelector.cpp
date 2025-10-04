@@ -110,27 +110,13 @@ void UTalentTreeSelector::ShowSpecialization(const int32 Index) const
 		if (i == Index)
 		{
 			ProfilePictures[i]->SetVisibility(ESlateVisibility::HitTestInvisible);
-		}
-		else
-		{
-			ProfilePictures[i]->SetVisibility(ESlateVisibility::Hidden);
-		}
-		
-		if (i == Index)
-		{
 			Names[i]->SetColorAndOpacity(SelectedSpecialization);
-		}
-		else
-		{
-			Names[i]->SetColorAndOpacity(UnselectedColor);
-		}
-		
-		if (i == Index)
-		{
 			Specializations[i]->SetVisibility(ESlateVisibility::SelfHitTestInvisible);
 		}
 		else
 		{
+			ProfilePictures[i]->SetVisibility(ESlateVisibility::Hidden);
+			Names[i]->SetColorAndOpacity(UnselectedColor);
 			Specializations[i]->SetVisibility(ESlateVisibility::Collapsed);
 		}
 	}
